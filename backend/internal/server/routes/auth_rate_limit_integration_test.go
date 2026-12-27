@@ -21,7 +21,7 @@ import (
 	"github.com/testcontainers/testcontainers-go/wait"
 )
 
-const authRouteRedisImageTag = "redis:8.4-alpine"
+const authRouteRedisImageTag = "redis:8-alpine"
 
 func TestAuthRegisterRateLimitThresholdHitReturns429(t *testing.T) {
 	ctx := context.Background()
